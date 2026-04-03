@@ -30,6 +30,9 @@ yarn-error.log*
 .env.production.local
 .env
 
+# Explicitly track the example file
+!.env.local.example
+
 # python
 __pycache__/
 *.py[cod]
